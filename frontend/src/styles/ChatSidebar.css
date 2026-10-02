@@ -14,7 +14,7 @@
 }
 .chat-sidebar {
   width: 320px;
-  min-width: 320px;
+  min-width: 280px;
   background: #f8f9fb;
   border-right: 1px solid #e5e7eb;
   display: flex;
